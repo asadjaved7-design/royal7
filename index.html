@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ROYAL 7 — Premium Pakistani Menswear and Fabric Collection.">
+  <title>ROYAL 7 | Premium Menswear</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="announcement">
+    COMPLIMENTARY DELIVERY ON ORDERS ABOVE PKR 10,000
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-main">ROYAL <b>7</b></span>
+      <span class="brand-sub">THE ART OF ELEGANCE</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">Our Story</a>
+      <a href="#founder">Founder</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="cart-btn" id="cartToggle">
+        Bag <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO BANNER -->
+    <section class="hero" id="home">
+
+      <div class="hero-image-wrap">
+        <img
+          class="hero-image"
+          src="assets/hero-banner.jpg"
+          alt="ROYAL 7 premium menswear model"
+          onerror="this.onerror=null;this.src='assets/asad-javed.jpg';"
+        >
+      </div>
+
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow">ROYAL 7 — PREMIUM MENSWEAR</span>
+
+        <h1>
+          Elegance That<br>
+          Defines Your <em>Royalty.</em>
+        </h1>
+
+        <p>
+          Discover premium fabrics and timeless Pakistani menswear
+          crafted for confidence, comfort and class.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#collection">Explore Collection</a>
+          <a class="btn btn-outline" href="#about">Our Story</a>
+        </div>
+      </div>
+
+      <div class="hero-signature">
+        QUALITY <i>·</i> STYLE <i>·</i> ROYALTY
+      </div>
+
+      <div class="hero-scroll">
+        SCROLL TO DISCOVER <span>↓</span>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+      <div>
+        <span class="benefit-icon">✧</span>
+        <strong>Premium Fabric</strong>
+        <small>Selected for quality</small>
+      </div>
+      <div>
+        <span class="benefit-icon">◇</span>
+        <strong>Timeless Style</strong>
+        <small>Made to be remembered</small>
+      </div>
+      <div>
+        <span class="benefit-icon">⌂</span>
+        <strong>Made for Comfort</strong>
+        <small>Style meets ease</small>
+      </div>
+      <div>
+        <span class="benefit-icon">✦</span>
+        <strong>Royal Experience</strong>
+        <small>Every detail matters</small>
+      </div>
+    </section>
+
+    <!-- COLLECTION -->
+    <section class="section collection-section" id="collection">
+      <div class="section-heading">
+        <span class="eyebrow">CURATED FOR YOU</span>
+        <h2>Explore Our <em>Collection</em></h2>
+        <p>Refined essentials for the modern gentleman.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="wash-wear">Wash & Wear</button>
+        <button class="filter-btn" data-filter="cotton">Cotton</button>
+        <button class="filter-btn" data-filter="premium">Premium</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section class="founder-section" id="founder">
+      <div class="founder-photo">
+        <img src="assets/asad-javed.jpg" alt="Muhammad Asad Javed — Founder of ROYAL 7">
+      </div>
+
+      <div class="founder-copy">
+        <span class="eyebrow">THE VISION BEHIND ROYAL 7</span>
+        <h2>A Personal Vision.<br><em>A Royal Standard.</em></h2>
+        <p>
+          ROYAL 7 is built around a simple belief: what you wear should
+          reflect your confidence and character. Our aim is to bring
+          together refined style, thoughtful fabric selection and a
+          distinctive identity.
+        </p>
+        <div class="founder-name">Muhammad Asad Javed</div>
+        <span class="founder-title">Founder — ROYAL 7</span>
+      </div>
+    </section>
+
+    <!-- MODEL COLLECTION -->
+    <section class="section model-section">
+      <div class="section-heading">
+        <span class="eyebrow">THE ROYAL EDIT</span>
+        <h2>Style It With <em>Confidence</em></h2>
+        <p>Discover a look for every moment.</p>
+      </div>
+
+      <div class="look-grid">
+        <article class="look-card">
+          <img src="assets/asad-navy-suit.jpg" alt="Navy Blue Suit" loading="lazy">
+          <div><span>01 / THE CLASSIC</span><h3>Royal Navy</h3></div>
+        </article>
+
+        <article class="look-card">
+          <img src="assets/asad-black-suit.jpg" alt="Black Suit" loading="lazy">
+          <div><span>02 / THE SIGNATURE</span><h3>Midnight Black</h3></div>
+        </article>
+
+        <article class="look-card">
+          <img src="assets/asad-ivory-suit.jpg" alt="Ivory Suit" loading="lazy">
+          <div><span>03 / THE ESSENTIAL</span><h3>Ivory Elegance</h3></div>
+        </article>
+
+        <article class="look-card">
+          <img src="assets/asad-beige-suit.jpg" alt="Beige Suit" loading="lazy">
+          <div><span>04 / THE REFINED</span><h3>Royal Beige</h3></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STATEMENT BANNER -->
+    <section class="statement-banner">
+      <div class="statement-inner">
+        <span class="eyebrow">DRESS BEYOND THE ORDINARY</span>
+        <h2>Wear Your <em>Standard.</em></h2>
+        <a href="#collection" class="btn btn-gold">Discover ROYAL 7</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="about-mark">R7</div>
+      <div>
+        <span class="eyebrow">MORE THAN WHAT YOU WEAR</span>
+        <h2>Made for Men Who Value <em>Elegance.</em></h2>
+        <p>
+          ROYAL 7 celebrates understated sophistication. From carefully
+          selected fabrics to a clean, confident look, every collection
+          is designed to make everyday dressing feel exceptional.
+        </p>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section" id="contact">
+      <span class="eyebrow">STAY IN THE LOOP</span>
+      <h2>Join the <em>Royal List.</em></h2>
+      <p>Be the first to hear about new collections and exclusive updates.</p>
+
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <p class="form-message" id="newsletterMessage"></p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="#home">
+        <span class="brand-main">ROYAL <b>7</b></span>
+        <span class="brand-sub">THE ART OF ELEGANCE</span>
+      </a>
+      <p>Timeless style. A royal standard.</p>
+    </div>
+
+    <div class="footer-links">
+      <strong>Explore</strong>
+      <a href="#collection">Collection</a>
+      <a href="#about">Our Story</a>
+      <a href="#founder">Founder</a>
+    </div>
+
+    <div class="footer-links">
+      <strong>Contact</strong>
+      <a href="mailto:hello@royal7.com">hello@royal7.com</a>
+      <a href="#" id="whatsappLink">WhatsApp</a>
+      <a href="#contact">Newsletter</a>
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="year"></span> ROYAL 7. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- SEARCH -->
+  <div class="search-panel" id="searchPanel">
+    <input type="search" id="searchInput" placeholder="Search collection...">
+    <button id="searchClose" aria-label="Close search">×</button>
+  </div>
+
+  <!-- CART -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-heading">
+      <h2>Your Bag</h2>
+      <button id="cartClose" aria-label="Close cart">×</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+      <p class="empty-cart">Your bag is currently empty.</p>
+    </div>
+
+    <div class="cart-total">
+      <span>Subtotal</span>
+      <strong id="cartTotal">PKR 0</strong>
+    </div>
+
+    <button class="checkout-btn" id="checkoutBtn">Continue on WhatsApp</button>
+
+    <small class="drawer-note">
+      Demo storefront — confirm product availability and delivery with our team.
+    </small>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
